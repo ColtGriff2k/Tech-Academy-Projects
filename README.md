@@ -1,2 +1,3 @@
 # Tech-Academy-Projects
-This repository is for my Tech Academy projects
+### This repository was created for my Tech Academy projects to test version control and repo skills.
+## The README.md proves it was a success.
